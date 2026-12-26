@@ -22,16 +22,9 @@ python3 -m http.server 8080
 
 ## Before going live
 
-Replace every `[BRACKETED]` placeholder. To find them all, run `grep -rn "\[" --include=*.html .`
-
-- Legal entity name and registered address
-- Grievance Officer name and email
-- Support and privacy email addresses, WhatsApp number, city (for court jurisdiction)
-- Hosting provider and KYC/PAN verification provider (privacy policy, section 3)
-- "Last updated" dates
-- Account deletion steps (privacy policy, section 7). Only mention the in-app option once the app has it.
-
-Have both legal pages reviewed by a lawyer before publishing.
+- Have both legal pages reviewed by a lawyer.
+- When the app gets an in-app "Delete account" option, add it to the privacy policy (section 7).
+- Update the "Last updated" date on a legal page whenever its content changes.
 
 ## Deploy
 
